@@ -1,14 +1,15 @@
 import { Link } from 'react-router-dom'
+import  './index.css'
 
 function HomePage(){
     return(
         <>
-            <nav>
+            {/* <nav>
                 <Link to="/teste">Teste
                 </Link>
-            </nav>
+            </nav> */}
 
-            <h1>Hihihi</h1>
+            <h1 className='title'>Hihihi</h1>
         </>
     )
 }
